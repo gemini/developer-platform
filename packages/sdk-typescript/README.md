@@ -2,6 +2,8 @@
 
 The Gemini TypeScript SDK provides access to Gemini trading platforms. It supports **Spot Trading**, **Prediction Markets**, **Derivatives and Perpetuals**, **Margin**, **Staking**, and **Real-Time Market Data**.
 
+For Go projects, see the [Gemini Go SDK](https://github.com/gemini/developer-platform/blob/main/packages/sdk-go/README.md).
+
 [![npm version](https://img.shields.io/npm/v/@gemini-markets/sdk.svg)](https://www.npmjs.com/package/@gemini-markets/sdk)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![TypeScript: Strict](https://img.shields.io/badge/TypeScript-Strict-blue.svg)](https://www.typescriptlang.org/)

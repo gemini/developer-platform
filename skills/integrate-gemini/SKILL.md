@@ -10,6 +10,8 @@ allowed-tools: Read, Grep, Glob, Edit, Write, Bash
 
 This skill provides step-by-step instructions, canonical API specifications (OpenAPI 3.0, AsyncAPI 3.0, FIX 4.4), and production-grade boilerplate for AI agents and developers to integrate with **Gemini** across REST, the modern WebSocket API (`wss://ws.gemini.com`), and FIX Protocol 4.4.
 
+For REST and WebSocket integrations, Gemini offers a [Go SDK](https://github.com/gemini/developer-platform/blob/main/packages/sdk-go/README.md) and a [TypeScript SDK](https://github.com/gemini/developer-platform/blob/main/packages/sdk-typescript/README.md).
+
 ---
 
 ## Capabilities & Objectives
