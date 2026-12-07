@@ -136,6 +136,7 @@ Configure your Claude client to use the server (example for Claude Desktop):
 - [Gemini REST API](https://developer.gemini.com/rest-api/)
 - [Gemini WebSocket API](https://developer.gemini.com/websocket-api/)
 - [Gemini Go SDK](packages/sdk-go/README.md)
+- [Gemini TypeScript SDK](packages/sdk-typescript/README.md)
 
 ## License
 
