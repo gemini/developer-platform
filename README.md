@@ -1,6 +1,6 @@
 # Gemini Developer Platform
 
-A suite of developer tools for integrating with the [Gemini](https://www.gemini.com/) cryptocurrency exchange API. Includes an MCP server for AI assistant integrations, multi-language SDK samples, and Claude Code skills.
+A suite of developer tools for integrating with the [Gemini](https://www.gemini.com/) cryptocurrency exchange API. Includes official Go and TypeScript SDKs, an MCP server for AI assistant integrations, multi-language SDK samples, and Claude Code skills.
 
 ## What's Included
 
