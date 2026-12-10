@@ -2,6 +2,8 @@
 
 Official Go library for the Gemini Exchange REST and WebSocket APIs.
 
+For TypeScript projects, see the [Gemini TypeScript SDK](../sdk-typescript/README.md).
+
 [![Go Version](https://img.shields.io/badge/go-1.23%2B-blue.svg)](https://golang.org)
 [![Dependencies](https://img.shields.io/badge/core%20dependencies-zero-brightgreen.svg)](#installation)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
